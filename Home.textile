@@ -45,5 +45,5 @@ Chinese Translation
 h5. 韓文翻訳
 Korean Translation
 
-|\2.SILV4　　　　|
+|\2.SILV4　　　　　　　　　|
 |"Web":https://blog.naver.com/tj3514|

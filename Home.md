@@ -1,0 +1,49 @@
+h2. ただ一度とないあの夏へ / To the Summer That’s Never Coming Back Again
+
+h4. ▋音楽 Music
+
+h5. 作詞作編曲
+Sound & Writing & Prod.
+
+|\2.椎乃味醂 (Sheeno mirin)|
+|"Twitter":https://twitter.com/sheeno3rin|"Web":https://lit.link/sheeno3rin|
+
+h5. ギターレコーディング
+E. Gt. Recording 
+
+|\2. きっとずっとぼっち（kittoZuttoBotti）|
+|"Twitter":https://twitter.com/alone_p_/|"Web":https://lit.link/kitozutobochi|
+
+h4. ▋動画 Video
+
+h5. キャラクターイラスト
+Character illustration
+
+|\2.鷲屋 (Washiya)　　　　|
+|"Twitter":https://twitter.com/washiya0|"Web":https://lit.link/washiya0|
+
+h5. 構成
+Composition
+
+|\2.柚璃遥 (Yuzuri Hal)　　|
+|"Twitter":https://twitter.com/Yuzuri_Hal|"Web":https://yuzurihal.work/|
+
+h4. ▋その他 Others
+
+h5. 言語関連支援
+Language Support
+
+|\2.Tackmyn Y.　　　　　　|
+|"Twitter":https://twitter.com/YorseTc|"Web":https://tackmyn.livedoor.blog/|
+
+h5. 中文翻訳
+Chinese Translation
+
+|\2.ふみゆう　　　　　　　|
+|"Web":https://four-cream-45d.notion.site/0a9ca5fa0e4b4065a5bb8260be6ab491|
+
+h5. 韓文翻訳
+Korean Translation
+
+|\2.SILV4　　　　|
+|"Web":https://blog.naver.com/tj3514|
